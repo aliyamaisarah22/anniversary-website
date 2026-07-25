@@ -1,0 +1,342 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body
+{
+    font-family: 'Poppins', sans-serif;
+}
+
+.hero
+{
+    width: 100%;
+    height: 100vh;
+
+    background-image: url("background.jpg");
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    position: relative;
+}
+
+.overlay
+{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}
+
+.content
+{
+    position: relative;
+    color: white;
+    text-align: center;
+    z-index: 2;
+    padding: 20px;
+}
+
+.content h1
+{
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.content p
+{
+    font-size: 20px;
+    line-height: 35px;
+    margin-bottom: 30px;
+}
+
+.btn
+{
+    display: inline-block;
+    padding: 12px 30px;
+    border-radius: 30px;
+    background: #ff6b81;
+    color: white;
+    text-decoration: none;
+    
+    font-size: 18px;
+    cursor: pointer;
+    transition: .5s;
+}
+
+.btn:hover
+{
+    background: #ff3d68;
+    transform: scale(1.05);
+}
+
+
+/* LETTER PAGE */
+
+.letter-page{
+
+    background:#fff6f8;
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:flex-start;
+
+    padding: 40px 0;
+
+}
+
+.envelope-container{
+
+    text-align:center;
+
+}
+
+.envelope{
+
+    font-size:100px;
+
+    cursor:pointer;
+
+    transition:.4s;
+
+}
+
+.envelope:hover{
+
+    transform:scale(1.1);
+
+}
+
+.envelope p{
+
+    font-size:20px;
+
+    color:#555;
+
+    margin-top:10px;
+
+}
+
+.letter-card{
+
+    display:none;
+
+    margin-top:30px;
+
+    width:90%;
+
+    max-width:700px;
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:20px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.1);
+
+    animation:fadeUp .8s;
+
+}
+
+.letter-card h2{
+
+    color:#ff6b81;
+
+    margin-bottom:20px;
+
+}
+
+.letter-card p{
+
+    line-height:35px;
+
+    color:#444;
+
+    margin-bottom:30px;
+
+}
+
+/*REASONS*/
+
+.reason-page
+{
+    background: #fff6f8;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.reason-card
+{
+    width: 90%;
+    max-width: 650px;
+    background: white;
+    padding: 40px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 15px 25px rgba(0,0,0,rgba(0,0,0,.1));
+    animation: fadeUp .8s;
+}
+
+.reason-card h2
+{
+    color: #ff6b81;
+}
+
+.reason-card h3
+{
+    margin: 20px 0;
+    color: #999;
+}
+
+.reason-card p
+{
+    font-size: 20px;
+    line-height: 35px;
+    color: #555;
+    min-height: 120px;
+}
+
+/* ENDING PAGE */
+
+.ending-page
+{
+    background: linear-gradient(135deg, #fff6f8, #ffe4ec);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    position: relative;
+}
+
+.ending-card
+{
+    width: 90%;
+    max-width: 700px;
+    background: white;
+    padding: 40px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 15px 35px rgba(0,0,0,.1);
+    z-index: 2;
+}
+
+.ending-card h1
+{
+    color: #ff6b81;
+}
+
+.ending-card p
+{
+    color: #555;
+    line-height: 32px;
+    margin: 25px 0;
+}
+
+#finalText
+{
+    color: #ff4d6d;
+    margin-top: 30px;
+    opacity: 0;
+    transition: 1s;
+}
+
+.hearts::before,
+.hearts::after
+{
+    content: "❤️ ❤️ ❤️ ❤️ ❤️ ❤️";
+    position: absolute;
+    width: 100%;
+    left: 0;
+    animation: floatHearts 12s linear infinite;
+    opacity: .25;
+    font-size: 35px;
+}
+
+.hearts::after
+{
+    animation-delay: 6s;
+}
+
+@keyframes floatHearts
+{
+    from{
+        transform: translateY(100vh);
+    }
+
+    to{
+        transform: translateY(-120vh);
+    }
+}
+
+#heartsContainer{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    pointer-events:none;
+
+    overflow:hidden;
+
+}
+
+.flying-heart{
+
+    position:absolute;
+
+    font-size:30px;
+
+    animation:fly 4s linear forwards;
+
+}
+
+@keyframes fly{
+
+    0%{
+
+        transform:translateY(0) scale(1);
+
+        opacity:1;
+
+    }
+
+    100%{
+
+        transform:translateY(-900px) scale(2);
+
+        opacity:0;
+
+    }
+
+}
+
+#theEnd{
+
+    margin-top:20px;
+
+    color:#ff6b81;
+
+    opacity:0;
+
+    transition:1s;
+
+}
+
